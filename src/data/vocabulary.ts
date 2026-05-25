@@ -1,0 +1,561 @@
+import { VocabCard } from '../types'
+
+export const vocabulary: VocabCard[] = [
+  // --- Greetings (5) ---
+  {
+    id: 'g01',
+    japanese: 'こんにちは',
+    reading: 'こんにちは',
+    romaji: 'konnichiwa',
+    chinese: '你好',
+    examples: [
+      { japanese: 'こんにちは、田中さん', reading: 'こんにちは、たなかさん', chinese: '你好，田中先生' },
+      { japanese: '先生にこんにちはと言った', reading: 'せんせいにこんにちはといった', chinese: '向老师说了你好' },
+    ],
+  },
+  {
+    id: 'g02',
+    japanese: 'ありがとう',
+    reading: 'ありがとう',
+    romaji: 'arigatou',
+    chinese: '谢谢',
+    examples: [
+      { japanese: 'ありがとうございます', reading: 'ありがとうございます', chinese: '非常感谢' },
+      { japanese: 'プレゼントをありがとう', reading: 'プレゼントをありがとう', chinese: '谢谢你的礼物' },
+    ],
+  },
+  {
+    id: 'g03',
+    japanese: 'すみません',
+    reading: 'すみません',
+    romaji: 'sumimasen',
+    chinese: '对不起 / 请问',
+    examples: [
+      { japanese: 'すみません、駅はどこですか', reading: 'すみません、えきはどこですか', chinese: '请问，车站在哪里？' },
+      { japanese: '遅れてすみません', reading: 'おくれてすみません', chinese: '对不起，我迟到了' },
+    ],
+  },
+  {
+    id: 'g04',
+    japanese: 'おはようございます',
+    reading: 'おはようございます',
+    romaji: 'ohayou gozaimasu',
+    chinese: '早上好',
+    examples: [
+      { japanese: '毎朝おはようと言う', reading: 'まいあさおはようという', chinese: '每天早上打招呼说早上好' },
+      { japanese: 'おはようございます、先生', reading: 'おはようございます、せんせい', chinese: '早上好，老师' },
+    ],
+  },
+  {
+    id: 'g05',
+    japanese: 'さようなら',
+    reading: 'さようなら',
+    romaji: 'sayounara',
+    chinese: '再见',
+    examples: [
+      { japanese: '友達にさようならを言った', reading: 'ともだちにさようならをいった', chinese: '向朋友说了再见' },
+      { japanese: 'さようなら、また来週', reading: 'さようなら、またらいしゅう', chinese: '再见，下周见' },
+    ],
+  },
+
+  // --- Adjectives (15) ---
+  {
+    id: 'a01',
+    japanese: '美味しい',
+    reading: 'おいしい',
+    romaji: 'oishii',
+    chinese: '好吃',
+    examples: [
+      { japanese: 'このケーキは美味しい', reading: 'このケーキはおいしい', chinese: '这个蛋糕很好吃' },
+      { japanese: '美味しい朝食を食べた', reading: 'おいしいちょうしょくをたべた', chinese: '吃了美味的早餐' },
+    ],
+  },
+  {
+    id: 'a02',
+    japanese: '大きい',
+    reading: 'おおきい',
+    romaji: 'ookii',
+    chinese: '大的',
+    examples: [
+      { japanese: '大きい犬が公園にいた', reading: 'おおきいいぬがこうえんにいた', chinese: '公园里有一只大狗' },
+      { japanese: '大きいりんごを買った', reading: 'おおきいりんごをかった', chinese: '买了一个大苹果' },
+    ],
+  },
+  {
+    id: 'a03',
+    japanese: '小さい',
+    reading: 'ちいさい',
+    romaji: 'chiisai',
+    chinese: '小的',
+    examples: [
+      { japanese: '小さい子供が遊んでいる', reading: 'ちいさいこどもがあそんでいる', chinese: '小孩子在玩耍' },
+      { japanese: '小さい声で話す', reading: 'ちいさいこえではなす', chinese: '小声说话' },
+    ],
+  },
+  {
+    id: 'a04',
+    japanese: '新しい',
+    reading: 'あたらしい',
+    romaji: 'atarashii',
+    chinese: '新的',
+    examples: [
+      { japanese: '新しい本を買った', reading: 'あたらしいほんをかった', chinese: '买了一本新书' },
+      { japanese: '新しい友達ができた', reading: 'あたらしいともだちができた', chinese: '交到了新朋友' },
+    ],
+  },
+  {
+    id: 'a05',
+    japanese: '古い',
+    reading: 'ふるい',
+    romaji: 'furui',
+    chinese: '旧的',
+    examples: [
+      { japanese: '古い映画が好きだ', reading: 'ふるいえいががすきだ', chinese: '喜欢老电影' },
+      { japanese: '古い建物を見学した', reading: 'ふるいたてものをけんがくした', chinese: '参观了古老的建筑' },
+    ],
+  },
+  {
+    id: 'a06',
+    japanese: '高い',
+    reading: 'たかい',
+    romaji: 'takai',
+    chinese: '贵的 / 高的',
+    examples: [
+      { japanese: 'このレストランは高い', reading: 'このレストランはたかい', chinese: '这家餐厅很贵' },
+      { japanese: '高い山に登りたい', reading: 'たかいやまにのぼりたい', chinese: '想爬高山' },
+    ],
+  },
+  {
+    id: 'a07',
+    japanese: '安い',
+    reading: 'やすい',
+    romaji: 'yasui',
+    chinese: '便宜的',
+    examples: [
+      { japanese: '安いスーパーで買い物する', reading: 'やすいスーパーでかいものする', chinese: '在便宜的超市购物' },
+      { japanese: '安くて美味しい店', reading: 'やすくておいしいみせ', chinese: '又便宜又好吃的店' },
+    ],
+  },
+  {
+    id: 'a08',
+    japanese: '楽しい',
+    reading: 'たのしい',
+    romaji: 'tanoshii',
+    chinese: '开心的',
+    examples: [
+      { japanese: '旅行はとても楽しかった', reading: 'りょこうはとてもたのしかった', chinese: '旅行非常开心' },
+      { japanese: '楽しい時間を過ごした', reading: 'たのしいじかんをすごした', chinese: '度过了快乐的时光' },
+    ],
+  },
+  {
+    id: 'a09',
+    japanese: '難しい',
+    reading: 'むずかしい',
+    romaji: 'muzukashii',
+    chinese: '难的',
+    examples: [
+      { japanese: '日本語は難しい', reading: 'にほんごはむずかしい', chinese: '日语很难' },
+      { japanese: '難しい問題を解いた', reading: 'むずかしいもんだいをといた', chinese: '解开了一道难题' },
+    ],
+  },
+  {
+    id: 'a10',
+    japanese: '簡単',
+    reading: 'かんたん',
+    romaji: 'kantan',
+    chinese: '简单的',
+    examples: [
+      { japanese: 'このゲームは簡単だ', reading: 'このゲームはかんたんだ', chinese: '这个游戏很简单' },
+      { japanese: '簡単な料理を作った', reading: 'かんたんなりょうりをつくった', chinese: '做了一道简单的料理' },
+    ],
+  },
+  {
+    id: 'a11',
+    japanese: '綺麗',
+    reading: 'きれい',
+    romaji: 'kirei',
+    chinese: '漂亮的',
+    examples: [
+      { japanese: '綺麗な花が咲いている', reading: 'きれいなはながさいている', chinese: '漂亮的花开着' },
+      { japanese: '部屋を綺麗にした', reading: 'へやをきれいにした', chinese: '把房间打扫干净了' },
+    ],
+  },
+  {
+    id: 'a12',
+    japanese: '速い',
+    reading: 'はやい',
+    romaji: 'hayai',
+    chinese: '快的',
+    examples: [
+      { japanese: '新幹線はとても速い', reading: 'しんかんせんはとてもはやい', chinese: '新干线非常快' },
+      { japanese: '速く走れる', reading: 'はやくはしれる', chinese: '能跑得很快' },
+    ],
+  },
+  {
+    id: 'a13',
+    japanese: '暑い',
+    reading: 'あつい',
+    romaji: 'atsui',
+    chinese: '热的',
+    examples: [
+      { japanese: '今日はとても暑い', reading: 'きょうはとてもあつい', chinese: '今天非常热' },
+      { japanese: '暑い夏が終わった', reading: 'あついなつがおわった', chinese: '炎热的夏天结束了' },
+    ],
+  },
+  {
+    id: 'a14',
+    japanese: '寒い',
+    reading: 'さむい',
+    romaji: 'samui',
+    chinese: '冷的',
+    examples: [
+      { japanese: '外はとても寒い', reading: 'そとはとてもさむい', chinese: '外面很冷' },
+      { japanese: '寒い冬の朝', reading: 'さむいふゆのあさ', chinese: '寒冷的冬日早晨' },
+    ],
+  },
+  {
+    id: 'a15',
+    japanese: '眠い',
+    reading: 'ねむい',
+    romaji: 'nemui',
+    chinese: '困的',
+    examples: [
+      { japanese: '授業中に眠い', reading: 'じゅぎょうちゅうにねむい', chinese: '上课时很困' },
+      { japanese: '眠いので早く寝る', reading: 'ねむいのではやくねる', chinese: '因为困所以早点睡' },
+    ],
+  },
+
+  // --- Verbs (15) ---
+  {
+    id: 'v01',
+    japanese: '食べる',
+    reading: 'たべる',
+    romaji: 'taberu',
+    chinese: '吃',
+    examples: [
+      { japanese: '朝ご飯を食べた', reading: 'あさごはんをたべた', chinese: '吃了早饭' },
+      { japanese: '何を食べますか', reading: 'なにをたべますか', chinese: '你要吃什么？' },
+    ],
+  },
+  {
+    id: 'v02',
+    japanese: '飲む',
+    reading: 'のむ',
+    romaji: 'nomu',
+    chinese: '喝',
+    examples: [
+      { japanese: '水を飲む', reading: 'みずをのむ', chinese: '喝水' },
+      { japanese: 'コーヒーを飲みながら話した', reading: 'コーヒーをのみながらはなした', chinese: '一边喝咖啡一边聊天' },
+    ],
+  },
+  {
+    id: 'v03',
+    japanese: '行く',
+    reading: 'いく',
+    romaji: 'iku',
+    chinese: '去',
+    examples: [
+      { japanese: '学校に行く', reading: 'がっこうにいく', chinese: '去学校' },
+      { japanese: '明日、東京に行きます', reading: 'あした、とうきょうにいきます', chinese: '明天去东京' },
+    ],
+  },
+  {
+    id: 'v04',
+    japanese: '来る',
+    reading: 'くる',
+    romaji: 'kuru',
+    chinese: '来',
+    examples: [
+      { japanese: '友達が家に来た', reading: 'ともだちがいえにきた', chinese: '朋友来家里了' },
+      { japanese: '何時に来ますか', reading: 'なんじにきますか', chinese: '几点来？' },
+    ],
+  },
+  {
+    id: 'v05',
+    japanese: '見る',
+    reading: 'みる',
+    romaji: 'miru',
+    chinese: '看',
+    examples: [
+      { japanese: '映画を見た', reading: 'えいがをみた', chinese: '看了电影' },
+      { japanese: 'テレビを見ながら食べる', reading: 'テレビをみながらたべる', chinese: '一边看电视一边吃饭' },
+    ],
+  },
+  {
+    id: 'v06',
+    japanese: '聞く',
+    reading: 'きく',
+    romaji: 'kiku',
+    chinese: '听 / 问',
+    examples: [
+      { japanese: '音楽を聞く', reading: 'おんがくをきく', chinese: '听音乐' },
+      { japanese: '先生に聞いてみた', reading: 'せんせいにきいてみた', chinese: '向老师问了一下' },
+    ],
+  },
+  {
+    id: 'v07',
+    japanese: '話す',
+    reading: 'はなす',
+    romaji: 'hanasu',
+    chinese: '说',
+    examples: [
+      { japanese: '日本語で話す', reading: 'にほんごではなす', chinese: '用日语说话' },
+      { japanese: '友達と電話で話した', reading: 'ともだちとでんわではなした', chinese: '和朋友打电话聊了' },
+    ],
+  },
+  {
+    id: 'v08',
+    japanese: '読む',
+    reading: 'よむ',
+    romaji: 'yomu',
+    chinese: '读',
+    examples: [
+      { japanese: '本を読むのが好きだ', reading: 'ほんをよむのがすきだ', chinese: '喜欢读书' },
+      { japanese: '毎日新聞を読む', reading: 'まいにちしんぶんをよむ', chinese: '每天读报纸' },
+    ],
+  },
+  {
+    id: 'v09',
+    japanese: '書く',
+    reading: 'かく',
+    romaji: 'kaku',
+    chinese: '写',
+    examples: [
+      { japanese: '手紙を書いた', reading: 'てがみをかいた', chinese: '写了一封信' },
+      { japanese: '漢字を書く練習をする', reading: 'かんじをかくれんしゅうをする', chinese: '练习写汉字' },
+    ],
+  },
+  {
+    id: 'v10',
+    japanese: '買う',
+    reading: 'かう',
+    romaji: 'kau',
+    chinese: '买',
+    examples: [
+      { japanese: 'スーパーで野菜を買う', reading: 'スーパーでやさいをかう', chinese: '在超市买蔬菜' },
+      { japanese: '新しい服を買いたい', reading: 'あたらしいふくをかいたい', chinese: '想买新衣服' },
+    ],
+  },
+  {
+    id: 'v11',
+    japanese: '使う',
+    reading: 'つかう',
+    romaji: 'tsukau',
+    chinese: '用',
+    examples: [
+      { japanese: '毎日スマホを使う', reading: 'まいにちスマホをつかう', chinese: '每天用手机' },
+      { japanese: 'この道具の使い方は？', reading: 'このどうぐのつかいかたは？', chinese: '这个工具怎么用？' },
+    ],
+  },
+  {
+    id: 'v12',
+    japanese: '起きる',
+    reading: 'おきる',
+    romaji: 'okiru',
+    chinese: '起床',
+    examples: [
+      { japanese: '毎朝七時に起きる', reading: 'まいあさしちじにおきる', chinese: '每天早上七点起床' },
+      { japanese: '今日は早く起きた', reading: 'きょうははやくおきた', chinese: '今天起得很早' },
+    ],
+  },
+  {
+    id: 'v13',
+    japanese: '寝る',
+    reading: 'ねる',
+    romaji: 'neru',
+    chinese: '睡觉',
+    examples: [
+      { japanese: '早く寝てください', reading: 'はやくねてください', chinese: '请早点睡觉' },
+      { japanese: '昨日は十二時に寝た', reading: 'きのうはじゅうにじにねた', chinese: '昨天十二点睡的' },
+    ],
+  },
+  {
+    id: 'v14',
+    japanese: '分かる',
+    reading: 'わかる',
+    romaji: 'wakaru',
+    chinese: '明白',
+    examples: [
+      { japanese: '意味が分かりました', reading: 'いみがわかりました', chinese: '明白了意思' },
+      { japanese: 'この問題が分からない', reading: 'このもんだいがわからない', chinese: '不明白这道题' },
+    ],
+  },
+  {
+    id: 'v15',
+    japanese: '覚える',
+    reading: 'おぼえる',
+    romaji: 'oboeru',
+    chinese: '记住',
+    examples: [
+      { japanese: '単語を覚える', reading: 'たんごをおぼえる', chinese: '记住单词' },
+      { japanese: '彼女の電話番号を覚えた', reading: 'かのじょのでんわばんごうをおぼえた', chinese: '记住了她的电话号码' },
+    ],
+  },
+
+  // --- Nouns (15) ---
+  {
+    id: 'n01',
+    japanese: '水',
+    reading: 'みず',
+    romaji: 'mizu',
+    chinese: '水',
+    examples: [
+      { japanese: '水を一杯飲んだ', reading: 'みずをいっぱいのんだ', chinese: '喝了一杯水' },
+      { japanese: '冷たい水が飲みたい', reading: 'つめたいみずがのみたい', chinese: '想喝冷水' },
+    ],
+  },
+  {
+    id: 'n02',
+    japanese: 'ご飯',
+    reading: 'ごはん',
+    romaji: 'gohan',
+    chinese: '米饭 / 饭',
+    examples: [
+      { japanese: 'ご飯を三杯食べた', reading: 'ごはんをさんばいたべた', chinese: '吃了三碗饭' },
+      { japanese: '晩ご飯は何ですか', reading: 'ばんごはんはなんですか', chinese: '晚饭是什么？' },
+    ],
+  },
+  {
+    id: 'n03',
+    japanese: '電車',
+    reading: 'でんしゃ',
+    romaji: 'densha',
+    chinese: '电车',
+    examples: [
+      { japanese: '電車で通勤する', reading: 'でんしゃでつうきんする', chinese: '乘电车上班' },
+      { japanese: '電車が遅れている', reading: 'でんしゃがおくれている', chinese: '电车晚点了' },
+    ],
+  },
+  {
+    id: 'n04',
+    japanese: '学校',
+    reading: 'がっこう',
+    romaji: 'gakkou',
+    chinese: '学校',
+    examples: [
+      { japanese: '学校まで歩いて行く', reading: 'がっこうまであるいていく', chinese: '走路去学校' },
+      { japanese: '学校の友達と遊ぶ', reading: 'がっこうのともだちとあそぶ', chinese: '和学校的朋友玩' },
+    ],
+  },
+  {
+    id: 'n05',
+    japanese: '仕事',
+    reading: 'しごと',
+    romaji: 'shigoto',
+    chinese: '工作',
+    examples: [
+      { japanese: '仕事が忙しい', reading: 'しごとがいそがしい', chinese: '工作很忙' },
+      { japanese: '新しい仕事を始めた', reading: 'あたらしいしごとをはじめた', chinese: '开始了新工作' },
+    ],
+  },
+  {
+    id: 'n06',
+    japanese: '時間',
+    reading: 'じかん',
+    romaji: 'jikan',
+    chinese: '时间',
+    examples: [
+      { japanese: '時間がありません', reading: 'じかんがありません', chinese: '没有时间' },
+      { japanese: '自由な時間を楽しむ', reading: 'じゆうなじかんをたのしむ', chinese: '享受自由的时间' },
+    ],
+  },
+  {
+    id: 'n07',
+    japanese: '友達',
+    reading: 'ともだち',
+    romaji: 'tomodachi',
+    chinese: '朋友',
+    examples: [
+      { japanese: '友達と映画を見た', reading: 'ともだちとえいがをみた', chinese: '和朋友看了电影' },
+      { japanese: '友達を作りたい', reading: 'ともだちをつくりたい', chinese: '想交朋友' },
+    ],
+  },
+  {
+    id: 'n08',
+    japanese: '家',
+    reading: 'いえ',
+    romaji: 'ie',
+    chinese: '家',
+    examples: [
+      { japanese: '家に帰りたい', reading: 'いえにかえりたい', chinese: '想回家' },
+      { japanese: '家で料理する', reading: 'いえでりょうりする', chinese: '在家做饭' },
+    ],
+  },
+  {
+    id: 'n09',
+    japanese: '駅',
+    reading: 'えき',
+    romaji: 'eki',
+    chinese: '车站',
+    examples: [
+      { japanese: '駅まで送ってください', reading: 'えきまでおくってください', chinese: '请送我到车站' },
+      { japanese: '駅の近くに住んでいる', reading: 'えきのちかくにすんでいる', chinese: '住在车站附近' },
+    ],
+  },
+  {
+    id: 'n10',
+    japanese: '映画',
+    reading: 'えいが',
+    romaji: 'eiga',
+    chinese: '电影',
+    examples: [
+      { japanese: '映画館で映画を見た', reading: 'えいがかんでえいがをみた', chinese: '在电影院看了电影' },
+      { japanese: '好きな映画は何ですか', reading: 'すきなえいがはなんですか', chinese: '你喜欢什么电影？' },
+    ],
+  },
+  {
+    id: 'n11',
+    japanese: '音楽',
+    reading: 'おんがく',
+    romaji: 'ongaku',
+    chinese: '音乐',
+    examples: [
+      { japanese: '音楽を聞くのが好きだ', reading: 'おんがくをきくのがすきだ', chinese: '喜欢听音乐' },
+      { japanese: '音楽の授業が楽しい', reading: 'おんがくのじゅぎょうがたのしい', chinese: '音乐课很开心' },
+    ],
+  },
+  {
+    id: 'n12',
+    japanese: '本',
+    reading: 'ほん',
+    romaji: 'hon',
+    chinese: '书',
+    examples: [
+      { japanese: '図書館で本を借りた', reading: 'としょかんでほんをかりた', chinese: '在图书馆借了书' },
+      { japanese: '面白い本を読んでいる', reading: 'おもしろいほんをよんでいる', chinese: '正在读一本有趣的书' },
+    ],
+  },
+  {
+    id: 'n13',
+    japanese: '病院',
+    reading: 'びょういん',
+    romaji: 'byouin',
+    chinese: '医院',
+    examples: [
+      { japanese: '病院に行かなければならない', reading: 'びょういんにいかなければならない', chinese: '必须去医院' },
+      { japanese: '病院の前で待っている', reading: 'びょういんのまえでまっている', chinese: '在医院门口等着' },
+    ],
+  },
+  {
+    id: 'n14',
+    japanese: 'お金',
+    reading: 'おかね',
+    romaji: 'okane',
+    chinese: '钱',
+    examples: [
+      { japanese: 'お金が足りない', reading: 'おかねがたりない', chinese: '钱不够' },
+      { japanese: 'お金を貯めている', reading: 'おかねをためている', chinese: '在攒钱' },
+    ],
+  },
+  {
+    id: 'n15',
+    japanese: '天気',
+    reading: 'てんき',
+    romaji: 'tenki',
+    chinese: '天气',
+    examples: [
+      { japanese: '今日の天気はいいね', reading: 'きょうのてんきはいいね', chinese: '今天天气真好' },
+      { japanese: '天気予報を見た', reading: 'てんきよほうをみた', chinese: '看了天气预报' },
+    ],
+  },
+]
